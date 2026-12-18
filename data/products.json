@@ -1,0 +1,47 @@
+[
+  {
+    "id": "b1a7c4e0-2d3f-4a8b-9c1e-7f6a5b4c3d01",
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 89.99,
+    "inStock": true,
+    "createdAt": "2026-12-18T09:00:00.000Z",
+    "updatedAt": "2026-12-18T09:00:00.000Z"
+  },
+  {
+    "id": "b1a7c4e0-2d3f-4a8b-9c1e-7f6a5b4c3d02",
+    "name": "USB-C Hub 7-in-1",
+    "category": "Electronics",
+    "price": 34.5,
+    "inStock": true,
+    "createdAt": "2026-12-18T09:05:00.000Z",
+    "updatedAt": "2026-12-18T09:05:00.000Z"
+  },
+  {
+    "id": "b1a7c4e0-2d3f-4a8b-9c1e-7f6a5b4c3d03",
+    "name": "Laptop Stand Aluminum",
+    "category": "Accessories",
+    "price": 29.0,
+    "inStock": false,
+    "createdAt": "2026-12-18T09:10:00.000Z",
+    "updatedAt": "2026-12-18T09:10:00.000Z"
+  },
+  {
+    "id": "b1a7c4e0-2d3f-4a8b-9c1e-7f6a5b4c3d04",
+    "name": "Desk Mat XL",
+    "category": "Accessories",
+    "price": 19.99,
+    "inStock": true,
+    "createdAt": "2026-12-18T09:15:00.000Z",
+    "updatedAt": "2026-12-18T09:15:00.000Z"
+  },
+  {
+    "id": "b1a7c4e0-2d3f-4a8b-9c1e-7f6a5b4c3d05",
+    "name": "Node.js Design Patterns",
+    "category": "Books",
+    "price": 45.0,
+    "inStock": true,
+    "createdAt": "2026-12-18T09:20:00.000Z",
+    "updatedAt": "2026-12-18T09:20:00.000Z"
+  }
+]
